@@ -1,0 +1,15 @@
+1. We found that the minimum number to infect all squares was 5(Question 2). 
+so if the min number to effect all cells was 5 then the max num for one cell to remain must
+be 4. Because the max was 5 to get all cells infected, meaning 4 wont get all cells infected.
+
+2. Since you must have two neighboring cells to become infected, you need diaganol touching
+cells to become infected at first because you are trying to find min and two touching cells
+wouldnt infect anyone else. So to infect all the cells you would need diaganol neighbors 
+throughout the whole grid and since this is a 5x5 grid the minimum number was 5.
+
+3. For the min number of 5 from question 2. Yes there is a way to arrange the cells to where 
+the infection wont spread. Which would be 1 in each corner(not touching any other infected)
+and one in the middle. Since no infected are next to eachother it is impossible for the
+disease to spread.
+
+4. 
